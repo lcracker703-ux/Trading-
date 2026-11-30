@@ -7,14 +7,14 @@
   },
   "BTC-USD": {
     "action": "SELL",
-    "date": "2026-11-27",
-    "price": 59866.37109375,
+    "date": "2026-11-28",
+    "price": 59321.421875,
     "strategy": "sma_trend_buffer"
   },
   "ETH-USD": {
     "action": "SELL",
-    "date": "2026-11-27",
-    "price": 1661.083251953125,
+    "date": "2026-11-28",
+    "price": 1645.990966796875,
     "strategy": "sma_trend_buffer"
   },
   "EURUSD=X": {
