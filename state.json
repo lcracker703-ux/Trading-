@@ -1,44 +1,44 @@
 {
   "AAPL": {
     "action": "BUY",
-    "date": "2026-12-10",
-    "price": 341.42999267578125,
+    "date": "2026-12-11",
+    "price": 338.6499938964844,
     "strategy": "sma_trend_buffer"
   },
   "BTC-USD": {
     "action": "SELL",
-    "date": "2026-12-09",
-    "price": 50420.12890625,
+    "date": "2026-12-10",
+    "price": 46876.62890625,
     "strategy": "sma_trend_buffer"
   },
   "ETH-USD": {
     "action": "SELL",
-    "date": "2026-12-09",
-    "price": 1509.607177734375,
+    "date": "2026-12-10",
+    "price": 1448.0616455078125,
     "strategy": "sma_trend_buffer"
   },
   "EURUSD=X": {
     "action": "SELL",
-    "date": "2026-12-10",
-    "price": 1.0892059803009033,
+    "date": "2026-12-11",
+    "price": 1.0761945247650146,
     "strategy": "sma_trend_buffer"
   },
   "GBPUSD=X": {
     "action": "SELL",
-    "date": "2026-12-10",
-    "price": 1.3050400018692017,
+    "date": "2026-12-11",
+    "price": 1.2907721996307373,
     "strategy": "sma_trend_buffer"
   },
   "MSFT": {
     "action": "BUY",
-    "date": "2026-12-10",
-    "price": 441.6000061035156,
+    "date": "2026-12-11",
+    "price": 439.9100036621094,
     "strategy": "sma_trend_buffer"
   },
   "SPY": {
     "action": "SELL",
-    "date": "2026-12-10",
-    "price": 703.5,
+    "date": "2026-12-11",
+    "price": 705.2899780273438,
     "strategy": "sma_trend_buffer"
   }
 }
